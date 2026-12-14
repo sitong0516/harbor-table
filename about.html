@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harbor Table | About and Visit</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1>Harbor Table</h1>
+        <p>A family restaurant with food made for sharing</p>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="about.html" class="active" aria-current="page">About &amp; Visit</a>
+            <a href="reserve.html">Reservations</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="welcome">
+            <div>
+                <h2>Our Story</h2>
+                <p>Harbor Table is a fictional family-owned restaurant inspired by the small neighborhood restaurants around Boston.</p>
+                <p>Our idea is simple: make familiar dishes with fresh ingredients and provide a relaxed place where people can spend time together.</p>
+            </div>
+            <img src="images/dining-room.png" alt="Illustration of tables, chairs, and windows in the restaurant">
+        </section>
+
+        <div class="details">
+            <article class="info-card">
+                <h2>Opening Hours</h2>
+                <table>
+                    <thead>
+                        <tr><th scope="col">Day</th><th scope="col">Hours</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Monday</td><td>Closed</td></tr>
+                        <tr><td>Tuesday–Friday</td><td>11:30 am–9:00 pm</td></tr>
+                        <tr><td>Saturday–Sunday</td><td>11:30 am–9:00 pm</td></tr>
+                    </tbody>
+                </table>
+            </article>
+            <article class="info-card">
+                <h2>Location &amp; Contact</h2>
+                <p>Concept location: Boston, Massachusetts.</p>
+                <p>Email: <a href="mailto:hello@harbortable.example">hello@harbortable.example</a> (demo address).</p>
+                <p>For local visitor information, visit <a href="https://www.boston.gov/">Boston.gov</a>.</p>
+                <p><a href="reserve.html">Plan your group visit</a></p>
+            </article>
+        </div>
+
+        <!-- Local audio and video with native browser controls -->
+        <section>
+            <h2>A Taste of Harbor Table</h2>
+            <div class="details">
+                <article class="info-card">
+                    <h3>Meet Our Menu</h3>
+                    <video controls preload="metadata" poster="images/pasta.png">
+                        <source src="media/menu-tour.mp4" type="video/mp4">
+                        Your browser does not support video.
+                    </video>
+                    <p>A short, silent slideshow introducing our pasta, salad, and cheesecake.</p>
+                </article>
+                <article class="info-card">
+                    <h3>Listen to Our Welcome Tune</h3>
+                    <audio controls preload="metadata">
+                        <source src="media/welcome.wav" type="audio/wav">
+                        Your browser does not support audio.
+                    </audio>
+                    <p>A short original instrumental tune to give visitors a sense of our relaxed atmosphere.</p>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Harbor Table &bull; Family Dining</p>
+        <p>Fictional restaurant website for a class project.</p>
+    </footer>
+</body>
+</html>

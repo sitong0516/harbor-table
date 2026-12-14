@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harbor Table | Home</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>Harbor Table</h1>
+        <p>A family restaurant with food made for sharing</p>
+        <nav>
+            <a href="index.html" class="active" aria-current="page">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="about.html">About &amp; Visit</a>
+            <a href="reserve.html">Reservations</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="welcome">
+            <div>
+                <h2>Welcome to Harbor Table</h2>
+                <p>Enjoy fresh pasta, seasonal salads, and homemade desserts in a comfortable neighborhood dining room.</p>
+                <p>Come for lunch with friends or bring the family for dinner. We are happy to have you at our table.</p>
+                <a class="button" href="menu.html">View Our Menu</a>
+                <a class="button secondary" href="reserve.html">Plan a Visit</a>
+            </div>
+            <!-- Image link leading to another page -->
+            <a href="about.html">
+                <img src="images/dining-room.png" alt="Illustration of our cozy restaurant dining room">
+            </a>
+        </section>
+
+        <section>
+            <h2>From Our Kitchen</h2>
+            <p>Use the arrows to see some of our favorite dishes.</p>
+            <!-- A simple JavaScript slideshow -->
+            <div class="slideshow">
+                <img id="slideImage" src="images/pasta.png" alt="Illustration of tomato basil pasta">
+                <p id="slideCaption">Tomato Basil Pasta</p>
+                <button type="button" onclick="previousSlide()">Previous</button>
+                <button type="button" onclick="nextSlide()">Next</button>
+            </div>
+        </section>
+
+        <section class="visit-note">
+            <h2>Come See Us</h2>
+            <p>Tuesday–Sunday, 11:30 am–9:00 pm. Lunch and dinner served daily when open.</p>
+            <a href="about.html">See hours and contact details</a>
+        </section>
+    </main>
+
+    <footer>
+        <p>Harbor Table &bull; Family Dining</p>
+        <p>Fictional restaurant website for a class project.</p>
+    </footer>
+</body>
+</html>

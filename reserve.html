@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harbor Table | Reservations</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>Harbor Table</h1>
+        <p>A family restaurant with food made for sharing</p>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="about.html">About &amp; Visit</a>
+            <a href="reserve.html" class="active" aria-current="page">Reservations</a>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Plan Your Visit</h2>
+            <p>Complete the form to preview your reservation and estimate the cost of a group meal. This is a class project; no real booking is made and no information is sent.</p>
+            <!-- JavaScript checks the form and calculates the estimated cost -->
+            <form id="reservationForm" onsubmit="return checkReservation()" novalidate>
+                <label for="guestName">Your name</label>
+                <input type="text" id="guestName" name="guestName" required>
+
+                <label for="email">Email address</label>
+                <input type="email" id="email" name="email" required>
+
+                <div class="form-row">
+                    <div>
+                        <label for="date">Visit date</label>
+                        <input type="date" id="date" name="date" required>
+                    </div>
+                    <div>
+                        <label for="time">Arrival time</label>
+                        <select id="time" name="time" required>
+                            <option value="">Choose a time</option>
+                            <option>11:30 am</option>
+                            <option>12:30 pm</option>
+                            <option>1:30 pm</option>
+                            <option>5:00 pm</option>
+                            <option>6:00 pm</option>
+                            <option>7:00 pm</option>
+                            <option>8:00 pm</option>
+                        </select>
+                    </div>
+                </div>
+
+                <label for="guests">Number of guests (1–8)</label>
+                <input type="number" id="guests" name="guests" min="1" max="8" required>
+
+                <label for="meal">Meal option (estimated cost per guest)</label>
+                <select id="meal" name="meal" required>
+                    <option value="">Choose a meal</option>
+                    <option value="18">Lunch – $18</option>
+                    <option value="26">Dinner – $26</option>
+                </select>
+
+                <label for="notes">Special requests (optional)</label>
+                <textarea id="notes" name="notes" rows="3"></textarea>
+
+                <button type="submit">Preview Reservation</button>
+                <p id="result" role="status"></p>
+            </form>
+        </section>
+
+        <section class="visit-note">
+            <h2>Before You Visit</h2>
+            <p>We are closed on Mondays. Meal estimates exclude tax, drinks, and gratuity.</p>
+            <p><a href="menu.html">Browse the menu</a> or <a href="about.html">check our hours</a>.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Harbor Table &bull; Family Dining</p>
+        <p>Fictional restaurant website for a class project.</p>
+    </footer>
+</body>
+</html>
